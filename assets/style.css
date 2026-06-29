@@ -1,0 +1,18 @@
+/* Estilo para que todas las imágenes de la tienda tengan el mismo tamaño */
+.card-img-top {
+    height: 300px;
+    object-fit: cover; /* Esto evita que la imagen se estire feo */
+}
+
+/* Ajuste para las imágenes dentro del modal (carrusel del vestido) */
+#carouselDetalle img {
+    height: 400px;
+    object-fit: contain; /* Para que el vestido se vea completo sin recortes */
+    background-color: #f8f9fa;
+}
+
+/* Color personalizado para los botones basado en tus fotos (opcional) */
+.btn-success {
+    background-color: #ff8a80 !important; /* Un tono coral similar al fondo de tus fotos */
+    border: none;
+}
